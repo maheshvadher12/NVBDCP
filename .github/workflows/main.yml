@@ -29,6 +29,7 @@ jobs:
       - name: Add Android platform
         run: |
           npx cap add android
+          npx --yes @capacitor/assets generate --android --iconBackgroundColor '#1e3a5f' --iconBackgroundColorDark '#1e3a5f'
           npx cap sync android
 
       - name: Build debug APK
